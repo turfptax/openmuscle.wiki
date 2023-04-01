@@ -1,12 +1,18 @@
-Use the Train-Random-Forest-Regressor-Save2CSV.py file to train the machine learning model.
+# Use the Demo folder for training your own model
 
-In the folder 'MachineLearning' you will find all the required files.
+## Train-Model.py
 
-To load the model that has already been trained you will have to download it here: https://turfptax-my.sharepoint.com/:f:/p/mde/EkM4ak0Q3KFPpRHp2MSWp1wBbA-oGd9gcwdz4Dc1zvTZ7Q?e=SaytKZ
+Train-Model.py is setup to use the 'Trained-Demo-Model.pkl' pickle file as an export.
 
-For live predictions use the file Live-Machine-Learning-Prediction.py
+The input CSV file is 'Data-Captures/training_file9_USED TO TRAIN MODEL.csv'
 
-This utilizes the pygame library to display the output of the open muscle band and the lask system.
+When you run the program it will feed in the data from the csv file and train it with the 12 features and the 4 labels. These labels are also referred to as tokens, but they are supplying the model with the desired outputs from the system.
 
-If you do not have a lask system you can use the recorded training session data to send prerecorded signals to the system for testing.
+For the demo file it takes ~2 minutes to train the model.
+
+It will also export the 20% of the test data with the predictions to a CSV file.
+
+The model is stored inside of the pickle file to be used to make live predictions.
+
+
 
