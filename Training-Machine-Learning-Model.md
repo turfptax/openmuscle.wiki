@@ -17,8 +17,8 @@ The model is stored inside of the pickle file to be used to make live prediction
 ## Convert data to CSV Format
 If you do not have the data in CSV format from open muscle you will need to use the 'Data-Captures' folder to take the raw text file json and convert it.
 
-# filter-training-data-convert-CSV.py
-The convert training data program takes the raw text json file from the recorded session and pairs the LASK data with the Open Muscle data.
+# sensor_data_filter.py
+The sensor_data_filter takes the raw text json file from the recorded session and pairs the LASK data with the Open Muscle data. This is also done during live predictions to send the model the same format information as was sent during the training phase.
 
 Since UDP packets come in one at a time, we will have to pair them by timestamps and throw out data that does not have a pair.
 
