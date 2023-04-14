@@ -1,6 +1,0 @@
-- [x] Create an open-source hardware forearm bracelet :OM12 
- - [x] create the open-source software to acquire the training data :UDPserver
- - [x] build a hand gesture detection device for data **target values** :LASK4
- - [ ] Create an open-source server to store training data and negotiate connections
- - [ ] Raise awareness and ask people to help by providing training data
- - [ ] Create a 'pre-production' version of the bracelet and lask
