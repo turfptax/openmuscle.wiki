@@ -35,7 +35,7 @@ We are in the process of building documentation for the Open Muscle Band and con
 
 [Access documentation here](Documentation)
 
-## Development
+## Development Roadmap
 The development of the Open Muscle Band is an ongoing process, with rapid improvements being made to the prototypes. Stay tuned for updates on the progress and advancements in the project.
 
-[See the development roadmap here](Development)
+[See the development roadmap here](Development Roadmap)
