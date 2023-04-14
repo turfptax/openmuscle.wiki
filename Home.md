@@ -18,24 +18,24 @@ The Open Muscle Band is built on the hardware version 5.3.0, featuring:
 - OpenMuscle V5.3.0 Custom PCB
 - MakerFocus 2A 5V Chargin Protection Module for 18650
 
-[See detailed hardware information here](hardware.md)
+[See detailed hardware information here](Hardware)
 
 ## Machine Learning
 The Open Muscle Band utilizes a Random Forest Regressor to train its Machine Learning capabilities, providing accurate and efficient performance monitoring and support.
 
-[Learn more about the Machine Learning implementation](machine-learning.md)
+[Learn more about the Machine Learning implementation](Machine Learning)
 
 ## Demo
 Check out the working examples of the Open Muscle Band in action, located in the demo folder. These examples showcase the current capabilities of the device and its potential applications.
 
-[View demos here](demo.md)
+[View demos here](Demo)
 
 ## Documentation
 We are in the process of building documentation for the Open Muscle Band and continually improving the prototypes. As we finalize the first development version of the hardware, we will devote more time to creating comprehensive documentation.
 
-[Access documentation here](documentation.md)
+[Access documentation here](Documentation)
 
 ## Development
 The development of the Open Muscle Band is an ongoing process, with rapid improvements being made to the prototypes. Stay tuned for updates on the progress and advancements in the project.
 
-[See the development roadmap here](development.md)
+[See the development roadmap here](Development)
