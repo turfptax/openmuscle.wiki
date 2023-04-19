@@ -49,3 +49,11 @@
 - GND: Output Negative Output –
 - OUT: Output Positive Output +
 - KEY: Output Enable Trigger Port (Low Pulse Trigger)
+
+#### Clevis Pin Sensors
+<br />
+<div align="center">
+    <img src="images/Open Muscle Clevis Pin Hall Magnet Sensor.png" alt="Logo" width="100%">
+    <img src="images/OpenMuscle-PressureSensor.jpg" alt="Logo" width="100%">
+</div>
+
